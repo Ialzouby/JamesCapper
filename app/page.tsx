@@ -25,7 +25,7 @@ export default function HomePage() {
       <section className="block" id="divisions">
         <div className="block-head">
           <p className="eyebrow">The work</p>
-          <h2>Five divisions</h2>
+          <h2>Six divisions</h2>
           <p>
             The practice is organised into divisions, each a family of machines, tools and the drawings that precede
             them. {TOTAL_WORKS} works in total.

@@ -156,4 +156,14 @@ export const WORKS: Record<string, Work[]> = {
     { title: "Aviators", kind: "d", width: 1650, height: 824 },
     { title: "", kind: "d", width: 1650, height: 824 },
   ],
+  "environmental-surveillance": [
+    { title: "Mudskipper", kind: "p", width: 1650, height: 1100, cover: true },
+    { title: "Greenhorn", kind: "p", width: 1650, height: 1100 },
+    { title: "Tread Toe", kind: "p", width: 1650, height: 1167 },
+    { title: "Monitor Studio I, maquette", kind: "p", width: 1650, height: 1100 },
+    { title: "Monitor Studio II, maquette", kind: "p", width: 1650, height: 1100 },
+    { title: "Treeplanter, maquette", kind: "p", width: 1600, height: 1067 },
+    { title: "Treeplanter, maquette", kind: "p", width: 1600, height: 1067 },
+    { title: "Monitor Hydraulic", kind: "r", width: 1600, height: 1137 },
+  ],
 }

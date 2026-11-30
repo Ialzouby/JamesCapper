@@ -9,6 +9,7 @@ export const DIVISIONS: Division[] = [
   { slug: "carving", name: "Carving", code: "CV" },
   { slug: "material-handling", name: "Material Handling", code: "MH" },
   { slug: "aviation", name: "Aviation", code: "AV" },
+  { slug: "environmental-surveillance", name: "Environmental Surveillance", code: "ES" },
 ]
 
 export const KIND_LABEL: Record<WorkKind, string> = {
